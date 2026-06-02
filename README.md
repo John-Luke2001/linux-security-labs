@@ -18,3 +18,9 @@ This repository contains Linux security exercises focused on system administrati
 
 ## Goal
 To build practical Linux skills that support cybersecurity and IT support roles.
+## Author
+
+John Pichon
+
+Google Cybersecurity Professional Certificate
+CompTIA Security+ Candidate
